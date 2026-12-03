@@ -1,11 +1,6 @@
 ## Allinllachu! ¡Hola! Hi! 👋
 
 My name is Bela, I am a community-centered designer, educator, and researcher exploring how AI and emerging technologies can foster learning, agency, cultural connection, and social mobility.
-<!-- Overall GitHub Stats Card -->
-![GitHub Stats](https://vercel.app)
-
-<!-- Most Used Languages Card -->
-![Top Languages](https://vercel.app)
 <!--
 **IsabelaSanchez/IsabelaSanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
