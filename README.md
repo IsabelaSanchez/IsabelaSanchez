@@ -1,6 +1,8 @@
 ## Allinllachu! ¡Hola! Hi! 👋
 
 My name is Bela, I am a community-centered designer, educator, and researcher exploring how AI and emerging technologies can foster learning, agency, cultural connection, and social mobility.
+
+[![](https://ghstats.dev/api/card?username=IsabelaSanchez&theme=tokyonight)](https://github.com/rowkavdev/GitHub-profile-stats)
 <!--
 **IsabelaSanchez/IsabelaSanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
