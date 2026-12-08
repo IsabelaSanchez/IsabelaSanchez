@@ -1,4 +1,4 @@
-## Allinllachu! ¡Hola! Hi! 👋 ![Hola! Imaynallan! Hi! I'm Bela](https://readmes.pages.dev/text/say/Hola!%2C%20Imaynallan!%2C%20Hi!%2C%20I'm%20Bela/wave)
+## ![Hola! Imaynallan! Hi! I'm Bela](https://readmes.pages.dev/text/say/Hola!%2C%20Imaynallan!%2C%20Hi!%2C%20I'm%20Bela/wave)
 
 My name is Bela, I am a community-centered designer, educator, and researcher exploring how AI and emerging technologies can foster learning, agency, cultural connection, and social mobility.
 <!--
