@@ -1,7 +1,6 @@
-## Allinllachu! ¡Hola! Hi! 👋
+## Allinllachu! ¡Hola! Hi! 👋 ![Hola! Imaynallan! Hi! I'm Bela](https://readmes.pages.dev/text/say/Hola!%2C%20Imaynallan!%2C%20Hi!%2C%20I'm%20Bela/wave)
 
 My name is Bela, I am a community-centered designer, educator, and researcher exploring how AI and emerging technologies can foster learning, agency, cultural connection, and social mobility.
-![Hi, I'm Bela](https://readmes.pages.dev/text/say/Hi%2C%20I'm%20Bela/wave)
 <!--
 **IsabelaSanchez/IsabelaSanchez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
